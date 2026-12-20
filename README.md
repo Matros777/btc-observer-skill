@@ -5,8 +5,8 @@ signals, a 24-hour Monte Carlo forecast, key levels and — its core — 2-week 
 flows (IBIT / FBTC, daily breakdown, pressure vs new supply, verdicts).**
 Not financial advice — signals are probabilities, not promises.
 
-![BTC Observer — cover](https://raw.githubusercontent.com/Matros777/btc-observer-skill/main/assets/cover.png)
-![BTC Observer — live dashboard: long/short dial & 2W spot BTC ETF flows](https://raw.githubusercontent.com/Matros777/btc-observer-skill/main/assets/dashboard.png)
+![BTC Observer — cover](https://raw.githubusercontent.com/Matros777/btc-observer-skill/main/assets/cover.png?v=2)
+![BTC Observer — live dashboard: long/short dial & 2W spot BTC ETF flows](https://raw.githubusercontent.com/Matros777/btc-observer-skill/main/assets/dashboard.png?v=2)
 
 ## What it is
 
