@@ -6,6 +6,7 @@ flows (IBIT / FBTC, daily breakdown, pressure vs new supply, verdicts).**
 Not financial advice — signals are probabilities, not promises.
 
 ![BTC Observer — cover](https://raw.githubusercontent.com/Matros777/btc-observer-skill/main/assets/cover.png)
+![BTC Observer — live dashboard: long/short dial & 2W spot BTC ETF flows](https://raw.githubusercontent.com/Matros777/btc-observer-skill/main/assets/dashboard-bearish.png)
 
 ## What it is
 
