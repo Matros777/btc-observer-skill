@@ -6,7 +6,7 @@ flows (IBIT / FBTC, daily breakdown, pressure vs new supply, verdicts).**
 Not financial advice — signals are probabilities, not promises.
 
 ![BTC Observer — cover](https://raw.githubusercontent.com/Matros777/btc-observer-skill/main/assets/cover.png)
-![BTC Observer — live dashboard: long/short dial & 2W spot BTC ETF flows](https://raw.githubusercontent.com/Matros777/btc-observer-skill/main/assets/dashboard-bearish.png)
+![BTC Observer — live dashboard: long/short dial & 2W spot BTC ETF flows](https://raw.githubusercontent.com/Matros777/btc-observer-skill/main/assets/dashboard.png)
 
 ## What it is
 
@@ -22,8 +22,6 @@ an AI agent pull the same data with one tool call.
 - **Full guide:** [EN](https://btc-observer.ivanbenks7-e96.workers.dev/guide) ·
   [RU](https://btc-observer.ivanbenks7-e96.workers.dev/guide-ru) ·
   [llms.txt](https://btc-observer.ivanbenks7-e96.workers.dev/llms.txt)
-
-![BTC Observer — live dashboard](https://raw.githubusercontent.com/Matros777/btc-observer-skill/main/assets/dashboard.png)
 
 ## What you get — five MCP tools
 
